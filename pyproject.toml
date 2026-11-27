@@ -1,0 +1,8 @@
+[project]
+name = "mediscan-ai"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "nibabel>=5.5.0",
+    "psutil>=7.2.2",
+]

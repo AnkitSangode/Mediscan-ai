@@ -1,0 +1,23 @@
+
+services:
+  orthanc:
+    image: orthancteam/orthanc:latest
+    container_name: mediscan-orthanc
+    restart: unless-stopped
+
+    ports:
+      - "8042:8042"
+      - "4242:4242"
+
+    environment:
+      ORTHANC__NAME: "MediScan AI Orthanc"
+      ORTHANC__REMOTE_ACCESS_ALLOWED: "true"
+      ORTHANC__AUTHENTICATION_ENABLED: "true"
+      ORTHANC__REGISTERED_USERS: |
+        {"mediscan": "mediscan_dev_password"}
+
+    volumes:
+      - orthanc-storage:/var/lib/orthanc/db
+
+volumes:
+  orthanc-storage:
