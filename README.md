@@ -510,4 +510,3 @@ MediScan AI builds upon open-source technologies and research contributions from
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [React](https://react.dev/)
 - [DVC](https://dvc.org/)
-</Writing
